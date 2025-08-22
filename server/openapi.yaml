@@ -1,0 +1,9 @@
+openapi: 3.0.3
+info: { title: LinguaLive API, version: 2.0.0 }
+paths:
+  /translate: { post: { summary: Translate text, responses: { '200': { description: OK } } } }
+  /ocr: { post: { summary: OCR + translate, responses: { '200': { description: OK } } } }
+  /languages: { get: { summary: List languages, responses: { '200': { description: OK } } } }
+  /auth/register: { post: { summary: Register } }
+  /auth/login: { post: { summary: Login } }
+  /org/{org}/glossary: { get: { summary: List glossary }, post: { summary: Add glossary entry } }

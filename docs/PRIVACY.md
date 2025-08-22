@@ -1,0 +1,1 @@
+Privacidad (GDPR). Consentimiento de voz, retención configurable, botón borrar todo.

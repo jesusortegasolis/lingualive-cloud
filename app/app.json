@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "LinguaLive",
+    "slug": "lingualive",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "android": {
+      "permissions": [
+        "INTERNET",
+        "RECORD_AUDIO",
+        "CAMERA"
+      ]
+    }
+  }
+}
